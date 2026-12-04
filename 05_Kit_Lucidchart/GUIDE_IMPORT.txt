@@ -1,0 +1,28 @@
+GUIDE D’IMPORT — AFRICA BUSINESS SARL
+
+Le document Lucidchart unique reste à créer après connexion du connecteur Lucidchart à Codex. Les SVG ci-dessous sont des sources vectorielles importables dans Lucidchart. Chaque source correspond à une page/figure et conserve sa mise en page. Une fois l’accès actif : créer un document vide, ajouter les pages dans cet ordre, importer chaque SVG dans une page distincte, puis partager le document en lecture.
+
+Ordre et noms exacts des pages :
+1. Fig. 1 : Cas d’utilisation du dispositif de gestion
+2. Fig. 2 : Diagramme de classes
+3. Fig. 3 : Séquence d’enregistrement d’une vente (3 ordinateurs et 3 souris)
+4. Fig. 4 : Activité d’approvisionnement des produits
+5. Fig. 5 : Activité d’enregistrement d’un paiement client
+6. Fig. 6 : Activité de gestion d’une commande fournisseur
+7. Fig. 7 : Diagramme de composants
+8. Fig. 8 : Modèle conceptuel des données (MCD)
+9. Fig. 9 : Modèle physique de données (MPD)
+
+Fichiers SVG d’import :
+fig-01-cas-utilisation.svg
+fig-02-classes.svg
+fig-03-sequence-vente.svg
+fig-04-activite-approvisionnement.svg
+fig-05-activite-paiement.svg
+fig-06-activite-commande-fournisseur.svg
+fig-07-composants.svg
+fig-08-mcd.svg
+fig-09-mpd.svg
+
+Réglages visuels : fond blanc ; bleu principal #073B72 ; or #D2AA32 ; bleu clair #DCE8F2 ; Georgia/serif ; connecteurs bleu principal ; coins arrondis. Conserver les noms exacts et une figure par page. Le SVG peut être placé comme objet vectoriel ; si les éléments doivent être modifiés individuellement, reconstruire les formes dans Lucidchart à partir du SVG de référence.
+
