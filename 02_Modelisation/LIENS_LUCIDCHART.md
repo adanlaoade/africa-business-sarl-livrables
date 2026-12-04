@@ -8,4 +8,12 @@ Ce lien existant est conservé pour les diagrammes UML. Le document contient act
 
 ## Modèles de données — document Lucidchart distinct
 
-Le MCD, le MLD et le MPD doivent figurer dans un second document Lucidchart. Il n’a pas encore pu être créé dans cette session : le contrôle de l’éditeur Lucidchart a échoué et aucun lien de remplacement n’est inventé. Cette séparation reste à terminer.
+Le MCD, le MLD et le MPD figurent dans ce second document Lucidchart, sur trois pages distinctes :
+
+1. MCD — Modèle conceptuel
+2. MLD — Modèle logique
+3. MPD — Modèle physique (MySQL)
+
+[AFRICA BUSINESS SARL — Modèles de données](https://lucid.app/lucidchart/cde922bc-bb26-4bd0-971f-f72efb5f162c/edit)
+
+Le MPD suit le schéma MySQL/MariaDB du livrable 3 pour XAMPP et phpMyAdmin. Une dernière vérification de la mise en page visuelle des modèles MLD et MPD reste à effectuer dans Lucidchart.
