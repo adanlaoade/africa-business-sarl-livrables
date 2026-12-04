@@ -1,0 +1,32 @@
++------------------------+
+| compte                 |
++------------------------+
+| achats@localhost       |
+| commercial@localhost   |
+| comptabilite@localhost |
+| direction@localhost    |
+| magasin@localhost      |
+| rh@localhost           |
++------------------------+
++-------------------------------------------------------------------------------------------------+
+| Grants for commercial@localhost                                                                 |
++-------------------------------------------------------------------------------------------------+
+| GRANT USAGE ON *.* TO `commercial`@`localhost`                                                  |
+| GRANT SELECT, INSERT, UPDATE ON `africa_business`.`client` TO `commercial`@`localhost`          |
+| GRANT SELECT ON `africa_business`.`lignevente` TO `commercial`@`localhost`                      |
+| GRANT SELECT ON `africa_business`.`produit` TO `commercial`@`localhost`                         |
+| GRANT SELECT ON `africa_business`.`v_facturestatut` TO `commercial`@`localhost`                 |
+| GRANT SELECT ON `africa_business`.`vente` TO `commercial`@`localhost`                           |
+| GRANT EXECUTE ON PROCEDURE `africa_business`.`sp_enregistrer_vente` TO `commercial`@`localhost` |
++-------------------------------------------------------------------------------------------------+
++------------------------------------------------------------------------------------------------------+
+| Grants for comptabilite@localhost                                                                    |
++------------------------------------------------------------------------------------------------------+
+| GRANT USAGE ON *.* TO `comptabilite`@`localhost`                                                     |
+| GRANT SELECT ON `africa_business`.`facture` TO `comptabilite`@`localhost`                            |
+| GRANT SELECT ON `africa_business`.`lignevente` TO `comptabilite`@`localhost`                         |
+| GRANT SELECT ON `africa_business`.`paiement` TO `comptabilite`@`localhost`                           |
+| GRANT SELECT ON `africa_business`.`v_facturestatut` TO `comptabilite`@`localhost`                    |
+| GRANT SELECT ON `africa_business`.`vente` TO `comptabilite`@`localhost`                              |
+| GRANT EXECUTE ON PROCEDURE `africa_business`.`sp_enregistrer_paiement` TO `comptabilite`@`localhost` |
++------------------------------------------------------------------------------------------------------+
